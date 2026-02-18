@@ -1,0 +1,21 @@
+{
+  "name": "my-first-mcp",
+  "version": "1.0.0",
+  "description": "A simple MCP server with weather tools for Claude Code",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "mcp",
+    "weather",
+    "claude"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^4.3.6"
+  }
+}
